@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Explorer – Cinematic Edition</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="loading-ring"></div>
+        <div class="loading-text">INITIALIZING</div>
+    </div>
+
+    <!-- UI Overlay -->
+    <div id="ui-container">
+        <div class="header">
+            <h1>☀ Solar Explorer</h1>
+            <p>Drag to orbit · Scroll to zoom · Click a planet</p>
+        </div>
+
+        <!-- Planet Info -->
+        <div id="planet-info" class="hidden">
+            <h2 id="planet-name">Earth</h2>
+            <div class="planet-stats">
+                <div class="stat-box">
+                    <div class="stat-label">Dist (AU)</div>
+                    <div class="stat-value" id="stat-distance">1.0</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-label">Radius</div>
+                    <div class="stat-value" id="stat-radius">1.0</div>
+                </div>
+            </div>
+            <p id="planet-desc">Description goes here.</p>
+            <button id="close-info">✕ CLOSE</button>
+        </div>
+
+        <!-- Planet Nav -->
+        <div class="planet-nav" id="planet-nav"></div>
+
+        <!-- Controls -->
+        <div class="controls">
+            <label>TIME</label>
+            <input type="range" id="speed-slider" min="0" max="3" step="0.1" value="1">
+            <div class="speed-display" id="speed-display">1.0×</div>
+        </div>
+
+        <!-- FPS -->
+        <div class="fps-counter" id="fps-counter">-- FPS</div>
+    </div>
+
+    <!-- 3D Canvas Container -->
+    <div id="canvas-container"></div>
+
+    <!-- Import Map for Three.js -->
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+
+    <!-- Main Script -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>
