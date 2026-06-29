@@ -8,20 +8,17 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
     <!-- Loading Screen -->
     <div id="loading-screen">
         <div class="loading-ring"></div>
         <div class="loading-text">INITIALIZING</div>
     </div>
-
     <!-- UI Overlay -->
     <div id="ui-container">
         <div class="header">
             <h1>☀ Solar Explorer</h1>
             <p>Drag to orbit · Scroll to zoom · Click a planet</p>
         </div>
-
         <!-- Planet Info -->
         <div id="planet-info" class="hidden">
             <h2 id="planet-name">Earth</h2>
@@ -38,24 +35,19 @@
             <p id="planet-desc">Description goes here.</p>
             <button id="close-info">✕ CLOSE</button>
         </div>
-
         <!-- Planet Nav -->
         <div class="planet-nav" id="planet-nav"></div>
-
         <!-- Controls -->
         <div class="controls">
             <label>TIME</label>
             <input type="range" id="speed-slider" min="0" max="3" step="0.1" value="1">
             <div class="speed-display" id="speed-display">1.0×</div>
         </div>
-
         <!-- FPS -->
         <div class="fps-counter" id="fps-counter">-- FPS</div>
     </div>
-
     <!-- 3D Canvas Container -->
     <div id="canvas-container"></div>
-
     <!-- Import Map for Three.js -->
     <script type="importmap">
         {
@@ -65,7 +57,6 @@
             }
         }
     </script>
-
     <!-- Main Script -->
     <script type="module" src="script.js"></script>
 </body>
